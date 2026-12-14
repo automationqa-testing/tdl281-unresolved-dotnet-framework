@@ -52,3 +52,5 @@ One workflow, `.github/workflows/ci.yml`: `integration`, `typescript`, `csharp`,
 - All data is fake.
 
 #dummy
+
+<!-- dummy commit 2026-12-14: re-run scan for TP-6698 -->
