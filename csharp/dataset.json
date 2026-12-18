@@ -1,13 +1,13 @@
 {
   "role": "sub-dataset",
   "parentDataset": "../dataset.json",
-  "branch": "CS_VNET8_SDKMSBUILD_CPM_MICRO",
-  "family": "net8",
-  "targetFramework": "net8.0",
-  "netLabel": ".NET 8",
+  "branch": "TDL281-unresolved-dotnet-framework",
+  "family": "net-unresolved",
+  "targetFramework": "$(OrderKitNetVersion)",
+  "netLabel": "Unresolved (MSBuild variable, resolves to net12.0 - newer than installed SDKs)",
   "languageVersion": "12.0",
   "languageVersionBelow": "11.0",
-  "sdkPin": "8.0.130",
+  "sdkPin": "",
   "cell": {
     "bundler": "sdk-msbuild",
     "packageManager": "cpm",

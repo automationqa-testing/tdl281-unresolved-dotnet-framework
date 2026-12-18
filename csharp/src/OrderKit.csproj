@@ -6,7 +6,7 @@
        one project instead of six. OrderKit.Tests is the only other project, and the
        repository holds exactly these two .csproj files. -->
   <PropertyGroup>
-    <TargetFramework>net8.0</TargetFramework>
+    <TargetFramework>$(OrderKitNetVersion)</TargetFramework>
     <AssemblyName>OrderKit</AssemblyName>
     <RootNamespace>OrderKit</RootNamespace>
     <!-- ASP.NET Core 8 REST API host (src/Api); the TypeScript client calls it. -->

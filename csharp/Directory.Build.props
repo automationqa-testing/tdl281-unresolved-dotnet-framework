@@ -2,6 +2,10 @@
 
   <PropertyGroup>
     <TargetFrameworkVersion></TargetFrameworkVersion>
+    <!-- Resolved at build time only; a static reader of the .csproj files cannot
+         see this value without evaluating MSBuild, so the exact target version
+         is unknown from the .csproj text alone (TDL-281 repro condition). -->
+    <OrderKitNetVersion>net12.0</OrderKitNetVersion>
     <Deterministic>true</Deterministic>
     <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
     <GenerateDocumentationFile>false</GenerateDocumentationFile>
